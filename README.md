@@ -1,4 +1,4 @@
-# NiyamSetu · BodhSetu
+# BodhSetu
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=260&section=header&text=BodhSetu&fontSize=80&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Making%20Government%20Rules%20Easy%20to%20Understand&descAlignY=58&descSize=22" alt="BodhSetu — Making Government Rules Easy to Understand" width="100%"/>
@@ -634,9 +634,9 @@ Honest and load-bearing — see `backend/docs/final-backend-evaluation.md` §9 f
 <br/>
 <br/>
 
-| Rohit Sharma | Diwarka Kaushik | Shivam Bharti | 
-|:---:|:---:|:---:|
-| 🧑‍💻 | 🧑‍💻 | 🧑‍💻 |
+| Rohit Sharma | Diwarka Kaushik | Shivam Bharti | Rajat | Mechapaia |
+|:---:|:---:|:---:|:---:|:---:|
+| 🧑‍💻 | 🧑‍💻 | 🧑‍💻 | 🧑‍💻 | 🧑‍💻 |
 
 
 <p align="center">
